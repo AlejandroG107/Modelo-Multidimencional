@@ -1,0 +1,103 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>NextHireMultidimensional</Database>
+    <Server>LEANDRO\SSAS</Server>
+    <ConnectionString>Data Source=LEANDRO\SSAS;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>DoNotProcess</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>p8iRqS2es4ykpKoH/yWbG9dYt54=16/11/2025 15:32:5016/11/2025 15:32:50</TimeStamp>
+        <ID>
+          <String>DW Next H</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>S6arvGjX+azbYjzSr2jKoMqF4Uw=16/11/2025 15:33:4516/11/2025 15:33:45</TimeStamp>
+        <ID>
+          <String>DW Next H</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>QWXJFGIhCNWFlHJ4v+hPL12s6Vc=16/11/2025 15:34:1716/11/2025 15:33:57</TimeStamp>
+        <ID>
+          <String>Dimension Municipio</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>TCGVVJc6KR2N0cCwDSI5C4AjsFE=16/11/2025 15:34:2716/11/2025 15:33:57</TimeStamp>
+        <ID>
+          <String>Dimension Habilidad</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>77SG8K1S30wjVUPuOXLgqTxHlgo=16/11/2025 15:34:4716/11/2025 15:33:57</TimeStamp>
+        <ID>
+          <String>Dimension Postulante</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>UC2JJOyt3aeNsz8ri4tBjLwX5W8=16/11/2025 15:35:0416/11/2025 15:33:57</TimeStamp>
+        <ID>
+          <String>Dimension Tiempo</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>DfQ6jlzDt9OXFbOjX6N7xa1XZNo=16/11/2025 15:35:1816/11/2025 15:33:57</TimeStamp>
+        <ID>
+          <String>Dimension Plaza</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>lvaHHvUCfDjV69cnuM7IsMObF6s=16/11/2025 15:35:3416/11/2025 15:33:57</TimeStamp>
+        <ID>
+          <String>Dimension Empresa</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>K4XESY0kqlHFnx2HJpZA69I7YTk=16/11/2025 15:35:4916/11/2025 15:33:57</TimeStamp>
+        <ID>
+          <String>Dimension Estado</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>6y1Pizcf3QL7C87dJ39H8ZZ0sKI=16/11/2025 15:35:5416/11/2025 15:33:57kBIzBmyJbxTqxJWUs7p4ypgXW5k=16/11/2025 15:33:5816/11/2025 15:33:57</TimeStamp>
+        <ID>
+          <String>DW Next H</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>Z5cfrHSgVKt8eBe1HGmMHyQRLYk=16/11/2025 15:29:5716/11/2025 15:29:56</TimeStamp>
+      <ID>
+        <String>NextHireMultidimensional</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2025-11-16T21:36:11.136667Z</LastDeployed>
+</DeploymentSnapshot>
